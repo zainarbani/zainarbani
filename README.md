@@ -18,11 +18,11 @@
 
 <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#486](https://github.com/BuSung-dev/Root-My-Galaxy/pull/486) in [BuSung-dev/Root-My-Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy)
-2. 💪 Opened PR [#486](https://github.com/BuSung-dev/Root-My-Galaxy/pull/486) in [BuSung-dev/Root-My-Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy)
-3. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5384284880) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
-4. 🗣 Commented on [#160](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/issues/160#issuecomment-5382372537) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
-5. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5382041615) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
+1. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5391717560) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
+2. ❌ Closed PR [#486](https://github.com/BuSung-dev/Root-My-Galaxy/pull/486) in [BuSung-dev/Root-My-Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy)
+3. 💪 Opened PR [#486](https://github.com/BuSung-dev/Root-My-Galaxy/pull/486) in [BuSung-dev/Root-My-Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy)
+4. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5384284880) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
+5. 🗣 Commented on [#160](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/issues/160#issuecomment-5382372537) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
 <!--END_SECTION:activity-->
 
 ---
