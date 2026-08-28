@@ -18,11 +18,11 @@
 
 <!-- https://github.com/jamesgeorge007/github-activity-readme -->
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5442061527) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
-2. 🗣 Commented on [#2](https://github.com/zainarbani/Root-My-Galaxy-Payloads/pull/2#issuecomment-5441877698) in [zainarbani/Root-My-Galaxy-Payloads](https://github.com/zainarbani/Root-My-Galaxy-Payloads)
-3. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5407387429) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
-4. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5407354142) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
-5. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5391717560) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
+1. 🗣 Commented on [#2](https://github.com/zainarbani/Root-My-Galaxy-Payloads/pull/2#issuecomment-5444363649) in [zainarbani/Root-My-Galaxy-Payloads](https://github.com/zainarbani/Root-My-Galaxy-Payloads)
+2. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5442061527) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
+3. 🗣 Commented on [#2](https://github.com/zainarbani/Root-My-Galaxy-Payloads/pull/2#issuecomment-5441877698) in [zainarbani/Root-My-Galaxy-Payloads](https://github.com/zainarbani/Root-My-Galaxy-Payloads)
+4. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5407387429) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
+5. 🗣 Commented on [#237](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads/pull/237#issuecomment-5407354142) in [BuSung-dev/Root-My-Galaxy-Payloads](https://github.com/BuSung-dev/Root-My-Galaxy-Payloads)
 <!--END_SECTION:activity-->
 
 ---
